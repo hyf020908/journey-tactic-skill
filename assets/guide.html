@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>目的地季节旅游攻略</title>
+  <style>
+    @page { size: A4; margin: 24mm; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0 auto;
+      max-width: 210mm;
+      padding: clamp(18px, 5vw, 24mm);
+      font: 11pt/1.65 "TeX Gyre Pagella", Palatino, "Songti SC",
+        "Noto Serif CJK SC", SimSun, serif;
+      color: #292c30;
+      overflow-wrap: anywhere;
+    }
+    header { text-align: center; margin-bottom: 16pt; }
+    header::after {
+      content: ""; display: block; width: 32mm; margin: 8pt auto 0;
+      border-bottom: 0.7pt solid #a5824c;
+    }
+    h1 { font-size: 18pt; line-height: 1.4; margin: 0 0 4pt; }
+    h2 { color: #245852; font-size: 14pt; margin: 14pt 0 4pt; }
+    h3 { color: #884936; font-size: 12pt; margin: 8pt 0 2pt; }
+    p { margin: 3pt 0; }
+    .note, a, .time { color: #415972; }
+    .note { font-size: 10pt; }
+    .time { margin-inline-end: 1em; }
+    @media print {
+      body { padding: 0; max-width: none; print-color-adjust: exact; }
+      header, h2, h3 { break-after: avoid; }
+      p { orphans: 2; widows: 2; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>目的地季节旅游攻略</h1>
+    <p class="note">出行日期与天数 · 抵离地点与时间</p>
+  </header>
+  <main>
+    <section>
+      <h2>行程安排</h2>
+      <h3>第1天 · 当日主题</h3>
+      <p><strong class="time">上午</strong>出发地点、交通方式、预计用时与游览安排。</p>
+      <!-- 大景区必填内部推荐路线；顺路的小景点按需补充。 -->
+      <p class="note">景区内推荐走法：入口 → 核心看点 → 内部接驳或步行段 → 出口；预计游览时长。</p>
+      <p><strong class="time">午后</strong>用餐地点、后续动线与固定约会。</p>
+      <!-- 仅在两项各有看点且都能接上后续安排时保留整个区块。 -->
+      <h3>弹性时段 · 任选一项</h3>
+      <p><strong class="time">景区甲</strong>看点与适合条件。从上一站前往的方式与用时、游览时长、到下一站的方式与用时。</p>
+      <p><strong class="time">景区乙</strong>看点与适合条件。从上一站前往的方式与用时、游览时长、到下一站的方式与用时。</p>
+      <p class="note">下一站及到达时间；按需注明预约截止或最迟离开时间。</p>
+    </section>
+    <section><h2>住宿安排</h2><p>入住日期、具体门店、每晚参考价与位置。</p></section>
+    <section><h2>美食推荐</h2><p>具体分店、菜品、营业时段与附近景点。</p></section>
+    <section><h2>携带物品</h2><p>基础物品、按当地气候与民俗增带的物品。</p></section>
+    <section><h2>核实来源</h2><p class="note">查询日期、对应项目与可点击的来源名称。</p></section>
+  </main>
+</body>
+</html>
