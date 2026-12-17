@@ -10,7 +10,8 @@
 \definecolor{pine}{HTML}{245852}
 \definecolor{clay}{HTML}{884936}
 \definecolor{slate}{HTML}{415972}
-\definecolor{brass}{HTML}{A5824C}
+\definecolor{foodpurple}{HTML}{702692}
+\newcommand{\foodname}[1]{\textcolor{foodpurple}{\bfseries #1}}
 \hypersetup{colorlinks=true,urlcolor=slate,linkcolor=pine}
 \ctexset{
   section={format=\rmfamily\songti\bfseries\fontsize{14}{19}\selectfont\color{pine},
@@ -22,31 +23,25 @@
 \newcommand{\guidetitle}{目的地季节旅游攻略}
 \newcommand{\journeystop}[2]{\par\textcolor{slate}{\textbf{#1}}\quad #2\par}
 \newcommand{\guidenote}[1]{{\small\color{slate}#1\par}}
+\newcommand{\meal}[2]{\par{\interlinepenalty=10000\journeystop{#1}{#2}}}
+\pagestyle{plain}
 \begin{document}
 \color{ink}
 \begin{center}
   {\songti\bfseries\fontsize{18}{25}\selectfont\guidetitle\par}
   \smallskip
-  \guidenote{出行日期与天数 · 抵离地点与时间}
-  {\color{brass}\rule{32mm}{0.7pt}}
+  \guidenote{出行日期 · 天数 · 同行人数}
 \end{center}
-\section*{行程安排}
-\subsection*{第1天 · 当日主题}
-\journeystop{上午}{出发地点、交通方式、预计用时与游览安排。}
-% 大景区必填内部推荐路线；顺路的小景点按需补充。
-\guidenote{景区内推荐走法：入口 → 核心看点 → 内部接驳或步行段 → 出口；预计游览时长。}
-\journeystop{午后}{用餐地点、后续动线与固定约会。}
-% 仅在两项各有看点且都能接上后续安排时保留整个区块。
-\subsection*{弹性时段 · 任选一项}
-\journeystop{景区甲}{看点与适合条件。从上一站前往的方式与用时、游览时长、到下一站的方式与用时。}
-\journeystop{景区乙}{看点与适合条件。从上一站前往的方式与用时、游览时长、到下一站的方式与用时。}
-\guidenote{下一站及到达时间；按需注明预约截止或最迟离开时间。}
 \section*{住宿安排}
-入住日期、具体门店、每晚参考价与位置。
-\section*{美食推荐}
-具体分店、菜品、营业时段与附近景点。
+入住日期、酒店全名、地址与必要联系方式。
+\section*{行程安排}
+\subsection*{第1天 · 日期与城市}
+\meal{早餐}{酒店早餐和出发时间。}
+\journeystop{上午}{到达方式、入口、核心看点、内部接驳与出口。}
+\meal{午餐}{从上一站步行至\foodname{餐厅全名（分店）}，写明用时和点菜分量。排队时可去\foodname{备选餐厅全名（分店）}，补上走法、用时和菜品。}
+\journeystop{下午}{游览路线与用时。有合适备选时写清任选一项及后续接驳。}
+\meal{晚餐}{从上一站前往\foodname{餐厅全名（分店）}，写明交通、用时和菜品。备选为\foodname{备选餐厅全名（分店）}，补上走法、用时和菜品。}
+\journeystop{晚上}{回店方式、用时与酒店全名。}
 \section*{携带物品}
-基础物品、按当地气候与民俗增带的物品。
-\section*{核实来源}
-\guidenote{查询日期、对应项目与可点击的来源名称。}
+基础物品及适合当地季节和活动的用品。
 \end{document}
